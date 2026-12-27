@@ -36,6 +36,8 @@ h1 small{display:block;font:400 .27em/1.6 "Site Name",var(--serif);color:var(--e
 .get{display:inline-block;margin-top:28px;border:9px solid transparent;border-image:url(media/forged_l.png) 9 fill / 9px;padding:9px 34px;font:700 20px/1.5 var(--serif);text-decoration:none;color:#fff3e2}
 .get:hover{border-image-source:url(media/forged_l_hot.png)}
 .get+p{margin-top:8px;font-size:15px;text-shadow:0 1px 8px #000}
+.ask{display:inline-block;color:var(--ember);font-weight:700;text-underline-offset:4px;padding:4px 0}
+.ask:hover{color:#ffbd85}
 .hold{position:absolute;z-index:3;right:16px;bottom:16px;width:44px;height:44px;border:1px solid #6d5f52;background:#0a0808c9;color:var(--ink);cursor:pointer;display:grid;place-items:center;padding:0}
 .hold svg{width:16px;height:16px;fill:currentColor}
 .hold .on{display:none}.hold[data-off] .on{display:block}.hold[data-off] .off{display:none}
